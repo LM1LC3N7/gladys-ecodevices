@@ -156,3 +156,5 @@ curl -s "http://192.168.1.20/api/xdevices.json?cmd=20"; echo
 # with the secure access:
 curl -s -u admin "http://192.168.1.20/api/xdevices.json?cmd=10"; echo
 ```
+
+GCE Electronics and its logo are trademarks of GCE Electronics. This integration is unofficial and is not affiliated with, endorsed or sponsored by GCE Electronics.

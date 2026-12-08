@@ -160,3 +160,4 @@
 - Guard r3 m5: no test pins `this.held?.direction === 'up'` on the threshold line (`src/guard.js:163`). Play
   1000 → jump accepted at 6000 → 999, 1000.3, 9000, 999.5 and check that 999.5 is held as a drop, never
   acceptable.
+- 2026-12-08 — Logo: permitted; https://www.gce-electronics.com/mentions-legales/ only a general site-content clause (no clause on logos or marks), holder GCE ELECTRONICS read there and in the footer; logo = https://www.gce-electronics.com/wp-content/uploads/2026/08/GCE-electronics-logo-horizontal-V2.png (header logo).

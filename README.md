@@ -47,3 +47,5 @@ Architecture and rules: [CLAUDE.md](CLAUDE.md). Decisions and open points:
 
 Apache-2.0 (see [LICENSE](LICENSE)); the ported logic of pyecodevices is
 under MIT, see [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
+
+GCE Electronics and its logo are trademarks of GCE Electronics. This integration is unofficial and is not affiliated with, endorsed or sponsored by GCE Electronics.

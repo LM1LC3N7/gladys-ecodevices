@@ -71,3 +71,5 @@ here: the tariff option is read from the answer (not chosen by the user), a
 total is built only when every index of the option is there, a drop or a jump
 is held by the guard of `src/guard.js` (from gladys-p1-monitor), not only
 skipped.
+
+GCE Electronics and its logo are trademarks of GCE Electronics. This integration is unofficial and is not affiliated with, endorsed or sponsored by GCE Electronics.
